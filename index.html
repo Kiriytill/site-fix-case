@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Roboto+Condensed:wght@300;400;700&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Озёрный<span>автосервис</span></a>
+      <nav class="nav">
+        <a href="#uslugi">Услуги</a>
+        <a href="prices.html">Цены</a>
+        <a href="#raboty">Наши работы</a>
+        <a href="#kontakty">Контакты</a>
+      </nav>
+      <div class="header__phone">+7 (900) 555-21-21</div>
+      <button class="menu-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Ремонт и обслуживание автомобилей</h1>
+      <p class="hero__text">Диагностика, ТО, шиномонтаж и ремонт любой сложности. Работаем без выходных с 9:00 до 21:00.</p>
+      <a href="#" class="btn">Записаться на ремонт</a>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Услуги и цены</h2>
+      <div class="services__grid">
+        <div class="service">
+          <h3>Компьютерная диагностика</h3>
+          <p>Проверим электронные системы, расшифруем ошибки и подскажем, что требует ремонта.</p>
+          <div class="service__price">1 200 ₽</div>
+        </div>
+        <div class="service">
+          <h3>Замена масла и фильтров</h3>
+          <p>Замена моторного масла, масляного и воздушного фильтра. Масло можно привезти своё.</p>
+          <div class="service__price">900 ₽</div>
+        </div>
+        <div class="service">
+          <h3>Шиномонтаж</h3>
+          <p>Сезонная смена колёс, балансировка и ремонт проколов. Хранение шин.</p>
+          <div class="service__price">2 000 ₽</div>
+        </div>
+        <div class="service">
+          <h3>Ремонт подвески</h3>
+          <p>Замена амортизаторов, рычагов, сайлентблоков и стоек стабилизатора.</p>
+          <div class="service__price">2 500 ₽</div>
+        </div>
+        <div class="service">
+          <h3>Тормозная система</h3>
+          <p>Замена колодок и дисков, прокачка тормозов, замена тормозной жидкости.</p>
+          <div class="service__price">1 500 ₽</div>
+        </div>
+        <div class="service">
+          <h3>Кондиционер</h3>
+          <p>Заправка, проверка на утечки и антибактериальная обработка системы.</p>
+          <div class="service__price">2 200 ₽</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="container">
+      <h2>Наши работы</h2>
+      <div class="works__grid">
+        <figure class="work"><img src="img/work-1.png"><figcaption>Шиномонтаж и балансировка</figcaption></figure>
+        <figure class="work"><img src="img/work-2.png"><figcaption>Компьютерная диагностика</figcaption></figure>
+        <figure class="work"><img src="img/work-3.png"><figcaption>Замена масла</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <div class="container contacts__inner">
+      <div class="contacts__info">
+        <h2>Контакты</h2>
+        <p>Ул. Озёрная, 21, въезд со стороны парковки</p>
+        <p>Ежедневно с 9:00 до 21:00</p>
+        <p class="contacts__phone">+7 (900) 555-21-21</p>
+      </div>
+      <form class="form" action="mail.php" method="post">
+        <h3>Запишитесь на ремонт</h3>
+        <input type="text" name="name" placeholder="Ваше имя">
+        <input type="text" name="phone" placeholder="Телефон">
+        <select name="service">
+          <option>Компьютерная диагностика</option>
+          <option>Замена масла и фильтров</option>
+          <option>Шиномонтаж</option>
+          <option>Ремонт подвески</option>
+          <option>Тормозная система</option>
+          <option>Кондиционер</option>
+        </select>
+        <textarea name="comment" placeholder="Марка автомобиля и что случилось"></textarea>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© 2019 Озёрный автосервис</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
