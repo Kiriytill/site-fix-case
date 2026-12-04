@@ -1,0 +1,32 @@
+/* Плашка «учебный проект»: подключается только в сборке для GitHub Pages */
+.demo-note {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  z-index: 100;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  padding: 10px 10px 10px 18px;
+  border-radius: 999px;
+  background: rgba(17, 17, 17, .92);
+  color: #fff;
+  font: 500 14px/1.35 Roboto, Arial, sans-serif;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .35);
+}
+.demo-note button {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.form-demo { margin-top: 12px; font-size: 14px; color: #9aa1a8; }
