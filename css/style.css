@@ -2,7 +2,8 @@
 
 body {
   font-family: 'Roboto', sans-serif;
-  font-size: 14px;
+  font-size: 16px;
+  line-height: 1.5;
   color: #222;
   background: #fff;
 }
@@ -130,9 +131,9 @@ h2 {
   margin-bottom: 14px;
 }
 .service p {
-  font-size: 13px;
-  line-height: 1.5;
-  color: #b5b5b5;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #5f6670;
 }
 .service__price {
   margin-top: 22px;
@@ -161,8 +162,8 @@ h2 {
 }
 .work figcaption {
   margin-top: 14px;
-  font-size: 13px;
-  color: #aaa;
+  font-size: 15px;
+  color: #555d66;
 }
 
 /* Контакты */
@@ -172,7 +173,7 @@ h2 {
 .contacts__info p {
   font-size: 16px;
   margin-bottom: 14px;
-  color: #999;
+  color: #5f6670;
 }
 .contacts__phone {
   font-size: 28px;
@@ -227,8 +228,8 @@ h2 {
 .footer {
   padding: 30px 0;
   background: #111;
-  color: #666;
-  font-size: 12px;
+  color: #9aa1a8;
+  font-size: 14px;
 }
 
 @media (max-width: 960px) {
