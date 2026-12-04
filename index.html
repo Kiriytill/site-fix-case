@@ -88,21 +88,51 @@
         <p>Ежедневно с 9:00 до 21:00</p>
         <p><a href="tel:+79005552121" class="contacts__phone">+7 (900) 555-21-21</a></p>
       </div>
-      <form class="form" action="mail.php" method="post">
-        <h3>Запишитесь на ремонт</h3>
-        <input type="text" name="name" placeholder="Ваше имя">
-        <input type="text" name="phone" placeholder="Телефон">
-        <select name="service">
-          <option>Компьютерная диагностика</option>
-          <option>Замена масла и фильтров</option>
-          <option>Шиномонтаж</option>
-          <option>Ремонт подвески</option>
-          <option>Тормозная система</option>
-          <option>Кондиционер</option>
-        </select>
-        <textarea name="comment" placeholder="Марка автомобиля и что случилось"></textarea>
-        <button type="submit" class="btn">Отправить</button>
-      </form>
+      <div class="form-box">
+        <form class="form" id="leadForm" action="send.php" method="post" novalidate>
+          <h3>Запишитесь на ремонт</h3>
+          <div class="field">
+            <label for="name">Ваше имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="60" required>
+            <p class="field__error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+            <p class="field__error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="service">Услуга</label>
+            <select id="service" name="service">
+              <option>Компьютерная диагностика</option>
+              <option>Замена масла и фильтров</option>
+              <option>Шиномонтаж</option>
+              <option>Ремонт подвески</option>
+              <option>Тормозная система</option>
+              <option>Кондиционер</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="comment">Марка автомобиля и что случилось <span class="optional">необязательно</span></label>
+            <textarea id="comment" name="comment" maxlength="1000"></textarea>
+          </div>
+          <!-- Ловушка для спам-ботов: человек это поле не видит -->
+          <div class="hp" aria-hidden="true"><label for="website">Сайт</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <input type="hidden" name="started">
+          <input type="hidden" name="page">
+          <div class="field">
+            <label class="check"><input name="consent" type="checkbox" value="1"> <span>Согласен на обработку персональных данных</span></label>
+            <p class="field__error" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn">Отправить</button>
+          <p class="form__error" role="alert"></p>
+        </form>
+        <div class="form-success" id="success" hidden>
+          <h3>Заявка принята!</h3>
+          <p>Мастер перезвонит вам в течение 15 минут и подберёт время.</p>
+          <button type="button" class="btn btn--ghost" id="again">Отправить ещё одну</button>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -111,5 +141,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
 </body>
 </html>
