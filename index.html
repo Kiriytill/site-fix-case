@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Document</title>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Roboto+Condensed:wght@300;400;700&display=block" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-960.jpg" media="(max-width: 960px)">
+  <link rel="preload" as="image" href="img/hero-1920.jpg" media="(min-width: 961px)">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
@@ -73,9 +75,9 @@
     <div class="container">
       <h2>Наши работы</h2>
       <div class="works__grid">
-        <figure class="work"><img src="img/work-1.png"><figcaption>Шиномонтаж и балансировка</figcaption></figure>
-        <figure class="work"><img src="img/work-2.png"><figcaption>Компьютерная диагностика</figcaption></figure>
-        <figure class="work"><img src="img/work-3.png"><figcaption>Замена масла</figcaption></figure>
+        <figure class="work"><img src="img/work-1-800.jpg" srcset="img/work-1-480.jpg 480w, img/work-1-800.jpg 800w" sizes="(max-width: 700px) 100vw, 380px" width="800" height="500" loading="lazy" decoding="async" alt="Колесо с литым диском и баллонный ключ в шиномонтажной зоне"><figcaption>Шиномонтаж и балансировка</figcaption></figure>
+        <figure class="work"><img src="img/work-2-800.jpg" srcset="img/work-2-480.jpg 480w, img/work-2-800.jpg 800w" sizes="(max-width: 700px) 100vw, 380px" width="800" height="500" loading="lazy" decoding="async" alt="Ноутбук с графиком компьютерной диагностики, подключённый к автомобилю"><figcaption>Компьютерная диагностика</figcaption></figure>
+        <figure class="work"><img src="img/work-3-800.jpg" srcset="img/work-3-480.jpg 480w, img/work-3-800.jpg 800w" sizes="(max-width: 700px) 100vw, 380px" width="800" height="500" loading="lazy" decoding="async" alt="Канистра моторного масла и ёмкость для слива старого масла"><figcaption>Замена масла</figcaption></figure>
       </div>
     </div>
   </section>

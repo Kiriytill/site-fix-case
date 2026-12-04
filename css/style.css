@@ -92,7 +92,7 @@ h2 {
 .hero {
   min-height: 760px;
   padding: 230px 0 120px;
-  background: linear-gradient(90deg, rgba(15,17,20,.85) 30%, rgba(15,17,20,.2)), url(../img/hero.png) center / cover;
+  background: linear-gradient(90deg, rgba(15,17,20,.85) 30%, rgba(15,17,20,.2)), url(../img/hero-1920.jpg) center / cover;
   color: #fff;
 }
 .hero h1 {
@@ -152,6 +152,8 @@ h2 {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
   border-radius: 6px;
 }
 .work figcaption {
@@ -224,6 +226,10 @@ h2 {
   background: #111;
   color: #666;
   font-size: 12px;
+}
+
+@media (max-width: 960px) {
+  .hero { background-image: linear-gradient(90deg, rgba(15,17,20,.85) 30%, rgba(15,17,20,.35)), url(../img/hero-960.jpg); }
 }
 
 @media (max-width: 1024px) {
