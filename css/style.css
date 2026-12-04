@@ -7,6 +7,10 @@ body {
   background: #fff;
 }
 
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 20px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
 a { color: inherit; text-decoration: none; }
 
 .container {
@@ -58,7 +62,7 @@ h2 {
 .logo span {
   display: block;
   font-size: 12px;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 4px;
 }
 .nav {
@@ -107,7 +111,6 @@ h2 {
   margin: 28px 0 44px;
   font-size: 18px;
   line-height: 1.5;
-  font-weight: 300;
 }
 
 /* Услуги */
@@ -134,7 +137,7 @@ h2 {
 .service__price {
   margin-top: 22px;
   font-size: 24px;
-  font-weight: 900;
+  font-weight: 700;
   color: #e2401c;
 }
 
