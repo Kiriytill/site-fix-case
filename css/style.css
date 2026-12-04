@@ -72,6 +72,7 @@ h2 {
   font-size: 20px;
   font-weight: 700;
 }
+.nav__phone { display: none; }
 .menu-toggle {
   display: none;
   width: 40px;
@@ -169,9 +170,9 @@ h2 {
   color: #999;
 }
 .contacts__phone {
-  font-size: 28px !important;
+  font-size: 28px;
   font-weight: 700;
-  color: #222 !important;
+  color: #222;
 }
 .form {
   flex: 1 1 400px;
@@ -226,6 +227,7 @@ h2 {
     font-size: 18px;
   }
   .nav.open a { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .nav.open .nav__phone { display: block; border-bottom: 0; font-weight: 700; color: #ff7a52; }
   .menu-toggle span { transition: transform .2s, opacity .2s; }
   .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
