@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страница не найдена — Озёрный автосервис</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1c1f23">
+  <link rel="icon" href="{{BASE}}favicon.svg" type="image/svg+xml">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      font-family: Roboto, Arial, sans-serif;
+      line-height: 1.5;
+      color: #fff;
+      background: #1c1f23;
+    }
+    .box { width: 100%; max-width: 720px; margin: 0 auto; padding: 60px 20px; }
+    .logo { display: inline-block; margin-bottom: 56px; color: #fff; text-decoration: none; font-weight: 700; font-size: 22px; text-transform: uppercase; }
+    .logo span { display: block; font-size: 11px; font-weight: 400; letter-spacing: 4px; }
+    .code { font-size: clamp(90px, 22vw, 160px); font-weight: 700; line-height: 1; color: #e2401c; }
+    h1 { margin: 16px 0 12px; font-size: clamp(26px, 6vw, 38px); line-height: 1.15; text-transform: uppercase; }
+    p { max-width: 520px; color: #c9ced4; font-size: 17px; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+    .btn { display: inline-block; padding: 16px 32px; border-radius: 4px; border: 2px solid #e2401c; color: #fff; text-decoration: none; font-weight: 700; text-transform: uppercase; font-size: 15px; }
+    .btn--fill { background: #e2401c; }
+  </style>
+</head>
+<body>
+  <main class="box">
+    <a class="logo" href="{{BASE}}">Озёрный<span>автосервис</span></a>
+    <div class="code">404</div>
+    <h1>Такой страницы нет</h1>
+    <p>Возможно, ссылка устарела или в адресе опечатка. Услуги, цены и запись на ремонт — на главной странице.</p>
+    <div class="links">
+      <a class="btn btn--fill" href="{{BASE}}">На главную</a>
+      <a class="btn" href="{{BASE}}#services">Услуги и цены</a>
+    </div>
+  </main>
+</body>
+</html>
