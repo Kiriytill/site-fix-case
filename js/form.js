@@ -5,6 +5,8 @@
   const button = form.querySelector('.btn');
   const formError = form.querySelector('.form__error');
   const phone = form.elements.phone;
+  // Демо-режим включается только в сборке для GitHub Pages: там нет PHP, заявка никуда не отправляется
+  const demo = 'demo' in document.documentElement.dataset;
 
   function stamp() {
     form.elements.started.value = String(Date.now());
@@ -79,6 +81,15 @@
     }
 
     setLoading(true);
+    if (demo) {
+      await new Promise(function (resolve) { setTimeout(resolve, 600); });
+      setLoading(false);
+      success.querySelector('p').textContent = 'Это демо-версия сайта: заявка никуда не отправлена. На хостинге с PHP она придёт в Telegram.';
+      form.hidden = true;
+      success.hidden = false;
+      success.querySelector('button').focus();
+      return;
+    }
     const controller = new AbortController();
     const timer = setTimeout(function () { controller.abort(); }, 15000);
     try {
